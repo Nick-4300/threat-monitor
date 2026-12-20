@@ -1,0 +1,12 @@
+{"timestamp":"2024-01-01T10:00:00","event_type":"alert","src_ip":"10.0.0.5","dest_ip":"8.8.8.8","alert":{"signature":"ET MALWARE C2","severity":1}}
+{"timestamp":"2024-01-01T10:00:01","event_type":"alert","src_ip":"10.0.0.5","dest_ip":"8.8.8.8","alert":{"signature":"ET MALWARE C2","severity":1}}
+{"timestamp":"2024-01-01T10:00:02","event_type":"alert","src_ip":"10.0.0.5","dest_ip":"8.8.8.8","alert":{"signature":"ET MALWARE C2","severity":1}}
+{"timestamp":"2024-01-01T10:00:03","event_type":"alert","src_ip":"10.0.0.5","dest_ip":"8.8.8.8","alert":{"signature":"ET MALWARE C2","severity":1}}
+{"timestamp":"2024-01-01T10:00:04","event_type":"alert","src_ip":"10.0.0.5","dest_ip":"8.8.8.8","alert":{"signature":"ET MALWARE C2","severity":1}}
+{"timestamp":"2024-01-01T10:00:05","event_type":"alert","src_ip":"10.0.0.6","dest_ip":"1.1.1.1","alert":{"signature":"ET POLICY Suspicious","severity":2}}
+{"timestamp":"2024-01-01T10:00:06","event_type":"dns","src_ip":"10.0.0.7","dns":{"query":"example.com"}}
+{"timestamp":"2024-01-01T10:00:07","event_type":"dns","src_ip":"10.0.0.7","dns":{"query":"example.com"}}
+{"timestamp":"2024-01-01T10:00:08","event_type":"dns","src_ip":"10.0.0.7","dns":{"query":"example.com"}}
+{"timestamp":"2024-01-01T10:00:09","event_type":"dns","src_ip":"10.0.0.7","dns":{"query":"example.com"}}
+{"timestamp":"2024-01-01T10:00:10","event_type":"dns","src_ip":"10.0.0.7","dns":{"query":"example.com"}}
+{"timestamp":"2024-01-01T10:00:11","event_type":"dns","src_ip":"10.0.0.7","dns":{"query":"example.com"}}
