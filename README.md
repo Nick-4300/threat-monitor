@@ -25,3 +25,5 @@ risk_score = 0.5*(cvss/10) + 0.3*(min(malicious_count,10)/10) + 0.2*(min(frequen
 
 ## Тесты
 python -m pytest
+
+### Итоговое домашнее задание. Демяник Н.В. МКБ261
