@@ -1,0 +1,41 @@
+[
+  {
+    "type": "alert",
+    "ip": "10.0.0.5",
+    "dest_ip": "8.8.8.8",
+    "signature": "ET MALWARE C2",
+    "cvss": 9.8,
+    "malicious_count": 2,
+    "frequency": 5,
+    "risk_score": 0.65,
+    "risk_level": "высокий",
+    "high_cvss": true,
+    "action": "notified"
+  },
+  {
+    "type": "alert",
+    "ip": "10.0.0.6",
+    "dest_ip": "1.1.1.1",
+    "signature": "ET POLICY Suspicious",
+    "cvss": 5.0,
+    "malicious_count": 3,
+    "frequency": 1,
+    "risk_score": 0.36,
+    "risk_level": "средний",
+    "high_cvss": false,
+    "action": "logged"
+  },
+  {
+    "type": "dns_flood",
+    "ip": "10.0.0.7",
+    "dest_ip": null,
+    "signature": "Suspicious DNS frequency",
+    "cvss": 5.0,
+    "malicious_count": 2,
+    "frequency": 6,
+    "risk_score": 0.43,
+    "risk_level": "средний",
+    "high_cvss": false,
+    "action": "logged"
+  }
+]
